@@ -1,0 +1,19 @@
+{
+  "name": "@mazhu/cryptofolio",
+  "version": "1.0.0",
+  "description": "CLI tool to track cryptocurrency portfolio holdings and P&L",
+  "main": "src/index.js",
+  "bin": {
+    "cryptofolio": "./src/index.js"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "echo \"No tests yet\" && exit 0"
+  },
+  "keywords": ["crypto", "portfolio", "blockchain", "cli"],
+  "author": "Mike Wang",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
